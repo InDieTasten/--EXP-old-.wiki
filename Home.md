@@ -1,4 +1,12 @@
 # Welcome to the --UntitledGame-- wiki!
-### This wiki is just to let you know that there will be following a GitHub Repository containing an example plugin for our game.
-
-### Just stay tuned :)
+### Creating an issue
+So far, we do not have problems with managing our issues, so feel free to
+create one regardless of the amount of detail you can provide :)
+### Contributing
+So far, we do not have the need of other programmers to be helping us out.
+Also we do not have any documentation yet(Mostly because we are so early
+in development that everything changes constantly)
+### Documentation
+As described above, we haven't worked on the documentation.
+We will soon start to explain how to create plugin_scripts and
+add your own contents and ideas to our game.
