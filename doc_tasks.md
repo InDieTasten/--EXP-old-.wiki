@@ -13,41 +13,63 @@
 - **Resources**
 
 # GUI
-## Menus
-
-***
-
+## Menu
 ### addMenu
-To create a new Menu you simply create a task:
-
-``gui addMenu {menuName}``
-
-where ``{menuName}`` is a unique name that later on identifies your new menu
-
-Example: ``pushTask("gui","addMenu","myMenu") --create the menu 'myMenu'``
+```lua
+Task: "gui addMenu {menuName}"
+with
+{menuName} -> Unique name of the new menu
+```
 
 ***
 
 ### removeMenu
-To remove an existing Menu you simply create a task:
-
-``gui removeMenu {menuName}``
-
-where ``{menuName}`` is the unique name that was specified at the initialisation
-
-Example: ``pushTask("gui","removeMenu","myMenu") --removes the menu 'myMenu'``
+```lua
+Task: "gui removeMenu {menuName}"
+with
+{menuName} -> Unique name of the menu to be removed
+```
 
 ***
 
 ### modifyMenu
-To modify an existing Menu you simply create a task:
+```lua
+Task: "gui modifyMenu {menuName} {property} {value}"
+with
+{menuName} -> Unique name of the menu to be modified
+{property} -> Property to be modified (See this list)
+{value}    -> Value the property gets set to
+```
 
-``gui modifyMenu {menuName} {property} {value}``
+***
 
-where ``{menuName}`` is the unique name that was specified at the initialisation
+## Element
+### addElement
+```lua
+Task: "gui addElement {menuName} {elemName}"
+with
+{menuName} -> Unique name of the menu the element is created in
+{elemName} -> Unique name of the new element
+```
 
-and ``{property}`` one of this list
+***
 
-and ``{value}`` the new value the property is set to
+### removeElement
+```lua
+Task: "gui removeElement {menuName} {elemName}"
+with
+{menuName} -> Unique name of the menu the element is deleted from
+{elemName} -> Unique name of the element to be removed
+```
 
-Example: ``pushTask("gui","modifyMenu","myMenu","width","50") --sets the width of the menu to 50``
+***
+
+### modifyElement
+```lua
+Task: "gui modifyElement {menuName} {elemName} {property} {value}"
+with
+{menuName} -> Unique name of the menu the element is deleted from
+{elemName} -> Unique name of the element to be removed
+{property} -> Property to be modified (See this list)
+{value}    -> Value the property gets set to
+```
