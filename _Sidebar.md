@@ -18,14 +18,22 @@
   - Pushing events
   - Next Steps
 - **Create GUI**
+  - Dock
   - Menu
-  - Element
-    - Button
-
+  - Element(s)
+  - Dialogs
+- **Other**
+  - Saving data
+  - Use of Settings
 
 ***
 
 ### Documentation
 - **Lua-API**
+  - Global Functions
+  - Stock Events
+  - Stock Tasks
+  - GUI Elements
+  - GUI Dialogs
 
 ***
