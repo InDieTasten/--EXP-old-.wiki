@@ -9,11 +9,23 @@
 ***
 
 ### Tutorials
-- **Writing a plugin**
+- **Writing basic plugin**
+  - What you need
+  - Hello Game
+  - Listen on events
+  - Pushing tasks
+  - Listen on tasks
+  - Pushing events
+  - Next Steps
+- **Create GUI**
+  - Menu
+  - Element
+    - Button
+
 
 ***
 
 ### Documentation
-- **Lua**
+- **Lua-API**
 
 ***
