@@ -1,7 +1,4 @@
-## Navigation
-
-***
-
+# Navigation
 ### Information
 - **[Overview](https://github.com/InDieTasten/--UntitledGame--/wiki)**
 - **[Game Ideas](https://github.com/InDieTasten/--UntitledGame--/wiki/Game---Ideas)**
@@ -25,6 +22,7 @@
 - **Other**
   - Saving data
   - Use of Settings
+  - Use of Resources
 
 ***
 
