@@ -30,7 +30,7 @@
 - **Lua-API**
   - Global Functions
   - Stock Events
-  - Stock Tasks
+  - [Stock Tasks](https://github.com/InDieTasten/--UntitledGame--/wiki/doc_tasks)
   - GUI Elements
   - GUI Dialogs
 
