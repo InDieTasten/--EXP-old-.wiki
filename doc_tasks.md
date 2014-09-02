@@ -11,6 +11,7 @@
 - **Level**
 - **Settings**
 - **Resources**
+- **Lua-API**
 
 # GUI
 ## Menu
@@ -73,3 +74,7 @@ with
 {property} -> Property to be modified (See this list)
 {value}    -> Value the property gets set to
 ```
+#Level
+#Settings
+#Resources
+#Lua-API
