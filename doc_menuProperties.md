@@ -1,0 +1,7 @@
+- id
+- width
+- height
+- x
+- y
+- title
+- visible
