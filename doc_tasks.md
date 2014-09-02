@@ -69,8 +69,8 @@ with
 ```lua
 Task: "gui modifyElement {menuName} {elemName} {property} {value}"
 with
-{menuName} -> Unique name of the menu the element is deleted from
-{elemName} -> Unique name of the element to be removed
+{menuName} -> Unique name of the menu the element to be modified is located
+{elemName} -> Unique name of the element to be modified
 {property} -> Property to be modified (See this list)
 {value}    -> Value the property gets set to
 ```
