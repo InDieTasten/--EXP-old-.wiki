@@ -8,10 +8,10 @@
     - [addElement](https://github.com/InDieTasten/--UntitledGame--/wiki/doc_tasks#addelement)
     - [removeElement](https://github.com/InDieTasten/--UntitledGame--/wiki/doc_tasks#removeelement)
     - [modifyElement](https://github.com/InDieTasten/--UntitledGame--/wiki/doc_tasks#modifyelement)
-- **Level**
-- **Settings**
-- **Resources**
-- **Lua-API**
+- **[Level](https://github.com/InDieTasten/--UntitledGame--/wiki/doc_tasks#level)**
+- **[Settings](https://github.com/InDieTasten/--UntitledGame--/wiki/doc_tasks#settings)**
+- **[Resources](https://github.com/InDieTasten/--UntitledGame--/wiki/doc_tasks#resources)**
+- **[Lua-API](https://github.com/InDieTasten/--UntitledGame--/wiki/doc_tasks#lua-api)**
 
 # GUI
 ## Menu
