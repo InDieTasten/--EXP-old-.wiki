@@ -1,13 +1,13 @@
 # Tasks interpreted by the game
-- **GUI**
-  - Menu
-    - addMenu
-    - removeMenu
-    - modifyMenu
-  - Element
-    - addElement
-    - removeElement
-    - modifyElement
+- **[GUI](https://github.com/InDieTasten/--UntitledGame--/wiki/doc_tasks#GUI)**
+  - [Menu](https://github.com/InDieTasten/--UntitledGame--/wiki/doc_tasks#Menu)
+    - [addMenu](https://github.com/InDieTasten/--UntitledGame--/wiki/doc_tasks#addmenu)
+    - [removeMenu](https://github.com/InDieTasten/--UntitledGame--/wiki/doc_tasks#removeMenu)
+    - [modifyMenu](https://github.com/InDieTasten/--UntitledGame--/wiki/doc_tasks#modifyMenu)
+  - [Element](https://github.com/InDieTasten/--UntitledGame--/wiki/doc_tasks#Element)
+    - [addElement](https://github.com/InDieTasten/--UntitledGame--/wiki/doc_tasks#addElement)
+    - [removeElement](https://github.com/InDieTasten/--UntitledGame--/wiki/doc_tasks#removeElement)
+    - [modifyElement](https://github.com/InDieTasten/--UntitledGame--/wiki/doc_tasks#modifyElement)
 - **Level**
 - **Settings**
 - **Resources**
