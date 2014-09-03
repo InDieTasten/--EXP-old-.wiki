@@ -4,10 +4,12 @@
     - [addMenu](https://github.com/InDieTasten/--UntitledGame--/wiki/doc_tasks#addmenu)
     - [removeMenu](https://github.com/InDieTasten/--UntitledGame--/wiki/doc_tasks#removemenu)
     - [modifyMenu](https://github.com/InDieTasten/--UntitledGame--/wiki/doc_tasks#modifymenu)
+    - [getMenuDef](https://github.com/InDieTasten/--UntitledGame--/wiki/doc_tasks#getmenudef)
   - [Element](https://github.com/InDieTasten/--UntitledGame--/wiki/doc_tasks#element)
     - [addElement](https://github.com/InDieTasten/--UntitledGame--/wiki/doc_tasks#addelement)
     - [removeElement](https://github.com/InDieTasten/--UntitledGame--/wiki/doc_tasks#removeelement)
     - [modifyElement](https://github.com/InDieTasten/--UntitledGame--/wiki/doc_tasks#modifyelement)
+    - [getElementDef](https://github.com/InDieTasten/--UntitledGame--/wiki/doc_tasks#getelementdef)
 - **[Level](https://github.com/InDieTasten/--UntitledGame--/wiki/doc_tasks#level)**
 - **[Settings](https://github.com/InDieTasten/--UntitledGame--/wiki/doc_tasks#settings)**
 - **[Resources](https://github.com/InDieTasten/--UntitledGame--/wiki/doc_tasks#resources)**
@@ -44,6 +46,16 @@ with
 
 ***
 
+### getMenuDef
+```lua
+Task: "gui getMenuDef {menuName} {property}"
+with
+{menuName} -> Unique name of the menu requested
+{property} -> Property requesting (See this list)
+```
+
+***
+
 ## Element
 ### addElement
 ```lua
@@ -73,6 +85,17 @@ with
 {elemName} -> Unique name of the element to be modified
 {property} -> Property to be modified (See this list)
 {value}    -> Value the property gets set to
+```
+
+***
+
+### getElementDef
+```lua
+Task: "gui getElementDef {menuName} {elemName} {property}"
+with
+{menuName} -> Unique name of the menu the element requested is located
+{elemName} -> Unique name of the element requested
+{property} -> Property requested (See this list)
 ```
 #Level
 #Settings
