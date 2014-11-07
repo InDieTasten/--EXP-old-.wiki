@@ -9,6 +9,9 @@ We will release the server software and you can run them yourself.
 ### Gameplay
 - We want our game to focus on Gameplay.
 - We want this game to be some sort of arcad'ish, but yet enough to explore to be offering long-term fun
+- Complex AI
+  - Genetic algorithm meet neural nets
+  - AI learns how to develop fitting behaviour
 - More specific
   - Gamepad support
   - Neverseen shield-weapon mechanism
