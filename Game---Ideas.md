@@ -3,14 +3,14 @@
 
 ### Multiplayer
 - This is the main goal we want to achieve. But it'll be a long way. And before considering multiplayer we want the single player to work correctly, so this could take some time.
-The type of multiplayer will be the following.
-We will release the server software and you can run them yourself.
+The architecture will result in distributed server software everyone can
+run for himself. (Like for example minecraft)
 
 ### Gameplay
 - We want our game to focus on Gameplay.
 - We want this game to be some sort of arcad'ish, but yet enough to explore to be offering long-term fun
 - Complex AI
-  - Genetic algorithm meet neural nets
+  - Genetic algorithm meets neural nets
   - AI learns how to develop fitting behaviour
 - More specific
   - Gamepad support
