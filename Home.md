@@ -1,4 +1,4 @@
-# Welcome to the --UntitledGame-- wiki!
+# Welcome to the EXPanded EXPloration wiki!
 ### WIP - Work in progress
 Welcome to the wiki. On the right side(►►►) you can
 find a navigation to all contents that will be added to the wiki.
